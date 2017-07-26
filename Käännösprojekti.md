@@ -7,6 +7,7 @@
 
 # Valmiina olevat paketit
 * AntiSpam.apk
+* AppIndexProvider.apk
 * ApplicationsProvider.apk
 * AuthManager.apk
 * Backup.apk
