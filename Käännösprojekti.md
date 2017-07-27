@@ -54,6 +54,7 @@
 * MiGalleryLockScreen.apk
 * MiPlay.apk
 * MiuiCamera.apk
+* MiuiDaemon.apk
 * MiuiGallery.apk
 * MiuiHome.apk
 * MiuiKeyguard
