@@ -67,6 +67,7 @@
 * MiuiVideo.apk
 * MiWallpaper.apk
 * Mms.apk
+* MtpDocumentsProvider.apk
 * Music.apk
 * NetworkAssistant2.apk
 * NfcNci.apk
