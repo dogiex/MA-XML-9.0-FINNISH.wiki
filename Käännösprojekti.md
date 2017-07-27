@@ -1,6 +1,7 @@
 # Työn alla
 * Cit.apk
 * EmergencyInfo.apk
+* GuardProvider.apk
 * Whetstone.apk
 * XiaomiAuthenticator.apk
 * YellowPage.apk
