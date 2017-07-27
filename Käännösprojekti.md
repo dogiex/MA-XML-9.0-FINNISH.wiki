@@ -1,6 +1,5 @@
 # Työn alla
 * Cit.apk
-* GuardProvider.apk
 * Whetstone.apk
 * XiaomiAuthenticator.apk
 * YellowPage.apk
@@ -40,6 +39,7 @@
 * framework-ext-res.apk
 * FusedLocation.apk
 * GameBoosterLauncher.apk
+* GuardProvider.apk
 * HTMLViewer.apk
 * InCallUi.apk
 * InputDevices.apk
