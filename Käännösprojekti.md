@@ -1,7 +1,6 @@
 # Työn alla
 * Cit.apk
 * Mipub.apk
-* Whetstone.apk
 * XiaomiAuthenticator.apk
 * YellowPage.apk
 
@@ -100,6 +99,7 @@
 * WallpaperCropper.apk
 * Weather.apk
 * WeatherProvider.apk
+* Whetstone.apk
 * XiaomiAccount.apk
 * XiaomiServiceFramework.apk
 * XiaomiSimActivateService.apk
