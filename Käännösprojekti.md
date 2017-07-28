@@ -1,6 +1,5 @@
 # Työn alla
 * Cit.apk
-* Mipub.apk
 * XiaomiAuthenticator.apk
 * YellowPage.apk
 
