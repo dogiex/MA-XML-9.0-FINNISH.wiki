@@ -1,6 +1,7 @@
 # Tässä ohjeet xiaomi.eu rommin asentamista varten
 ### Kuvat ei toimi tällä hetkellä, korjataan pikimmiten
-### En ota mitään vastuuta, jos laitteesi rikkoutuu yms. Teet tämän omalla vastuullasi.
+### En ota mitään vastuuta, jos laitteesi rikkoutuu yms.
+### Teet tämän omalla vastuullasi.
 
 ## 1. Tee Xiaomi tili
 Nykyään Xiaomi lukitsee kaikkien uusien laitteidensa bootloaderin, eli et voi asentaa laitteelle custom rommia (esim. xiaomi.eu rommia) ilman, että avaat tämän lukituksen. Jotta voit avata lukituksen sinulla täytyy ensin olla xiaomille tili (Mi Account). Luo siis tili ensin osoitteessa [en.miui.com](http://en.miui.com).
@@ -9,35 +10,31 @@ Nykyään Xiaomi lukitsee kaikkien uusien laitteidensa bootloaderin, eli et voi 
 Kirjaudu xiaomin foorumeille ja täytä tilisi puuttuvat turvallisuustiedot.
 
 ## 3. Pyydä lukituksen poistoa (bootloader unlock request)
-Mene sivustolle [http://en.miui.com/unlock/](http://en.miui.com/unlock/) ja pyydä tilillesi lukituksen poistoa. Huomaa, että tämä pyyntö on tilikohtainen, ei laitekohtainen, eli tämän sinun täytyy tehdä vain kerran per käyttäjätili. Kun olet tämän tehnyt, ei sinun tarvitse tätä tehdä enää ikinä.
-![Pyydä lukituksen poistoa](https://a.uguu.se/BQwJgl3dUK75_chrome_2017-06-11_17-08-36.png)  
-Kun pyydät lukituksen poistoa, ole rehellinen ja kerro miksi haluat poistaa lukituksen. Valehtelu tai copy+paste toiselta keskustelufoorumilta ei ole hyvä juttu ja pahimmassa tapauksessa Xiaomi saattaa jopa hylätä hakemuksesi.
+Mene sivustolle [http://en.miui.com/unlock/](http://en.miui.com/unlock/) ja pyydä tilillesi lukituksen poistoa. Huomaa, että tämä pyyntö on tilikohtainen, ei laitekohtainen, eli tämän sinun täytyy tehdä vain kerran per käyttäjätili. Kun olet tämän tehnyt, ei sinun tarvitse tätä tehdä enää ikinä. Kun pyydät lukituksen poistoa, ole rehellinen ja kerro miksi haluat poistaa lukituksen. Valehtelu tai copy+paste toiselta keskustelufoorumilta ei ole hyvä juttu ja pahimmassa tapauksessa Xiaomi saattaa jopa hylätä hakemuksesi.
 
 Hakemuksen käsittely saattaa kestää muutamasta minuutista jopa useaan päivään, joten älä saa sydänkohtausta, jos et saa mitään vastausta heiltä heti. Saat ensin kuitenkin vahvistusviestin tästä, jonka jälkeen seuraava viesti pitäisi olla joko hyväksyminen tai hylkääminen. Kun olet saanut hyväksynnän, voit huokaista helpotuksesta, sillä tätä kohtaa ei tarvitse enää käyttäjätililläsi tehdä.
 
 ## 4. Asenna uusin MIUI versio laitteellesi
-[Siirry](http://en.miui.com/download.html) seuraavaksi lataamaan uusin versio MIUI:sta.  
+1. Lataa [MiFlashTool](http://api.en.miui.com/url/MiFlashTool) koneellesi ja asenna se.  
+
+1. [Siirry](http://en.miui.com/download.html) seuraavaksi lataamaan uusin versio MIUI:sta.  
 Valitse sivuilta ensin laitteesi malli ja sen jälkeen "Flashing Guide" ja sitten "Fastboot Update":  
-![Flashing guide](https://a.uguu.se/Mhnqic0GKm1y_chrome_2017-06-11_17-18-09.png)  
-![Fastboot Update](https://a.uguu.se/twucclNVBfFl_chrome_2017-06-11_17-20-40.png)
 
-Lataa [MiFlashTool](http://api.en.miui.com/url/MiFlashTool) koneellesi ja asenna se.  
-![Lataa MiFlashTool](https://goo.gl/pS3rm9)
-
-Selaa listalta oma laitteesi (tässä esimerkissä siis Mi3) ja lataa tiedosto.
-![Fastboot Mi3 China Developer version link](https://goo.gl/qePpaO)  
+1. Selaa listalta oma laitteesi (tässä esimerkissä siis Mi3) ja lataa tiedosto.
 Suosittelen lataamaan China Developer Version, koska sillä lukituksen poisto toimii varmemmin. Global versiolla (developer tai stable) tämä nykyään toimii myös, joten päätös on sinun.
 
-Seuraa sivulla olevia muita ohjeita ja suorita asennus loppuun.
+1. Seuraa sivulla olevia muita ohjeita ja suorita asennus loppuun.
 
 ## 5. Avaa bootloader
-1. Kirjaudu laitteellasi Mi Accounttiin, jossa haluat avata bootloaderin
-1. Mene puhelimen asetuksissa seuraavaan polkuun: Settings > About phone, ota kehittäjäasetukset käyttöön napauttamalla 'MIUI version' kohtaa monta kertaa. Tämän jälkeen mene Settings > Additional settings > Developer options > Mi Unlock status, ja lisää Mi Accounttisi ja laitteesi.
+1. Jos laitteessasi bootloader ei ole lukittu (vanhemmat Xiaomin laitteet), voit ohittaa kokonaan tämän vaiheen. Bootloader lukituksen voit tarkistaa [Xiaomi.eu Device List kuvasta](https://xiaomi.eu/community/link-forums/rom-downloads.73/). 
+1. Kirjaudu laitteellasi Mi Accounttiin, jolla haluat avata laitteen bootloaderin
+1. Mene puhelimen asetuksissa seuraavaan polkuun: Settings > About phone, ota kehittäjäasetukset (Developer options) käyttöön napauttamalla 'MIUI version' kohtaa monta kertaa. Tämän jälkeen mene Settings > Additional settings > Developer options > Mi Unlock status, ja lisää Mi Accounttisi ja laitteesi.
 1. Lataa, asenna ja käynnistä unlocker ohjelma PC-tietokoneellasi [täältä](http://en.miui.com/unlock/download_en.html). Kirjaudu sisään Mi Accountillasi ohjelmassa.
 1. Käynnistä laitteesi fastboot-tilaan pitämällä Virtapainiketta ja Äänenvoimakkuus- painiketta pohjassa kunnes Mi-logo ilmestyy näytölle. Päästä Virtapainike irti, mutta pidä vielä Äänenvoimakkuus- painiketta pohjassa, kunnes olet fastboot-tilassa. Tämän jälkeen yhdistä laite tietokoneeseesi.
 1. Seuraa unlocker ohjelmassa ilmestyviä ohjeita ja avaa laitteesi bootloader.
 1. Valmista tuli!
 1. Jos ohjelma kertoo, "binding time is too short", kun yrität avata lukitusta, [kokeile vanhempaa Mi Unlock ohjelmaa](https://drive.google.com/open?id=0B9wtW2KGOf0RYWhLNG9ybWM3OG8).
+1. Jos ohjelma kertoo "binding time less than 72h", laitteesi täytyy olla linkitettynä Mi Account tiliisi vähintään 72 tuntia, ennen kuin voit avata sen bootloaderin.
 1. Käynnistä laite uudelleen.  
 [Lähde](https://www.reddit.com/r/Xiaomi/wiki/advanced/bootloader)
 
@@ -46,29 +43,27 @@ Seuraa [tässä sivustolla](https://forum.xda-developers.com/showthread.php?t=25
 
 ## 7. Asenna TWRP Recovery ja Xiaomi.eu rom
 1. Lataa tietokoneellesi official TWRP Recovery osoitteesta [https://twrp.me/](https://twrp.me/).  
-![Cancro TWRP Recovery download](https://goo.gl/m4rxW1)
 1. Mene takaisin laitteesi asetuksiin: Settings > Additional settings > Developer options ja ota USB-vianetsintä (USB-debug) käyttöön.
 1. Jos laitteesi kysyy sallitaanko USB-debugging, valitse "OK".
 1. Ota Fastboot-mode ja/tai OEM-unlock käyttöön, mikäli on.
 1. Avaa tietokoneeltasi se kansio, johon tallensit twrp recovery tiedoston ja nimeä tiedosto uudelleen "twrp.img", jotta se on helpompi kirjoittaa.
-1. Klikkaa tyhjää kohtaa kansiossa ja paina SHIFT+ hiiren oikea painike, jotta tulee valikko esiin jossa lukee avaa komentokehoite tähän (esimerkissä käytetään PowerShelliä).  
-![Valikko](https://goo.gl/Jtobpn)
+1. Klikkaa tyhjää kohtaa kansiossa ja paina SHIFT+ hiiren oikea painike, jotta tulee valikko esiin jossa lukee avaa komentokehoite tähän.  
 1. Testaa yhteyttä laitteellesi antamalla komento: adb devices  
-![adb devices](https://goo.gl/DXD8oe)
-1. Mikäli se näyttää yllä mainitulta kuvalta, tietokoneesi tunnistaa laitteen ja voit jatkaa eteenpäin.
+![adb devices](https://a.uguu.se/4Sbi6gVNeBZt_cmd_2017-08-04_17-01-53.png)
+1. Jos komentokehotteessa näkyy sarjakoodi ja sen perässä 'unauthorized', tietokoneesi tunnistaa laitteen, mutta joudut hyväksymään laitteessasi olevan pyynnön ottaa komentoja vastaan. Vahvista vain laitteeltasi 'OK' painiketta ja anna komento 'abd devices' uudelleen.
+1. Jos komentokehotteessa näkyy nyt sarjakoodi ja sen perässä 'device', voit jatkaa.
+![adb devices](https://a.uguu.se/p1ug6fZkBGoV_cmd_2017-08-04_17-02-12.png)
 1. Käynnistä laite takaisin fastboot tilaan jo mainittujen ohjeiden mukaisesti tai antamalla komento: adb reboot bootloader, jos laite vain käynnistyy uudelleen, käynnistä laite uudelleen fastboot-tilaan manuaalisesti.
-1. Anna komentokehotteessa komento: fastboot devices  
+1. Anna komentokehotteessa komento: 'fastboot devices'  
 ![Fastboot devices](https://www.androidcentral.com/sites/androidcentral.com/files/styles/w680h550/public/postimages/9274/fastboot-devices.jpg)
 1. Jos komentokehote ilmoittaa laitteen sarjakoodin ja sen perässä lukee 'fastboot', voit jatkaa.
-1. Asenna TWRP laitteelle antamalla komento: fastboot flash recovery twrp.img  
-![flash twrp](https://goo.gl/Kex0p8)
-1. Tämän jälkeen sinun täytyy käynnistää suoraan twrp recoveryyn kulkematta käyttöjärjestelmän kautta, muuten MIUI:n oma recovery korvaa TWRP recoveryn. Käynnistä laite recoveryyn painamalla Äänenvoimakkuus+ painiketta ja Virtapainiketta samanaikaisesti niin kauan, kuin näet Mi-logon ilmestyvän ruudulle ja sen jälkeen päästä irti Virtapainikkeesta, mutta paina vielä Äänenvoimakkuus+ painiketta niin kauan, kun TWRP recovery ilmestyy.
+1. Asenna TWRP laitteelle antamalla komento: 'fastboot flash recovery twrp.img'  
+1. Tämän jälkeen sinun täytyy käynnistää suoraan twrp recoveryyn kulkematta käyttöjärjestelmän kautta, muuten MIUI:n oma recovery korvaa TWRP recoveryn. Käynnistä laite recoveryyn painamalla Äänenvoimakkuus+ painiketta ja Virtapainiketta samanaikaisesti niin kauan, kuin näet Mi-logon ilmestyvän ruudulle ja sen jälkeen päästä irti Virtapainikkeesta, mutta paina vielä Äänenvoimakkuus+ painiketta niin kauan, kun TWRP recovery ilmestyy. Jos vahingossa joudut käyttöjärjestelmään, joudut asentamaan twrp recoveryn uudelleen edellä mainitun ohjeen mukaisesti.
 1. Jos TWRP recovery kysyy system modificationista jotain, valitse valintaruutu, "do not show this again" ja pyyhkäise "Swipe for modifications".
 1. Muista ottaa varmuuskopio (Backup) koko laitteestasi ja siirrä se tietokoneellesi, mikäli tälle on tarve (huom. laitteesi tiedostot katoaa sisäiseltä tallennustilalta).
 1. Mene Wipe valikkoon ja sieltä Format Data, kirjoita "yes", jolloin kaikki sisäinen tallennustilasi formatoituu eli poistetaan. Menetät siis kaikki tiedot, mitä laitteen sisäisellä tallennustilalla on. Tämä ei poista sd-kortillasi olevia tiedostoja. Paina näytöllä olevaa kotipainiketta ja valitse "Reboot" ja "Recovery". Laite täytyy käynnistää uudelleen recovery tilaan. Mikäli tämä painike ei toiminut, tee se käsin käyttäen Äänenvoimakkuus+ ja Virtapainikkeita.
 1. Tässä vaiheessa viimeistään recoveryn pitäisi kysyä "Keep System Read only?", valitse "Never show this screen during boot again" ja pyyhkäise "Swipe to Allow Modifications".
-1. Lataa ja siirrä lataamasi [Xiaomi.eu rom](https://xiaomi.eu/community/link-forums/rom-downloads.73/) laitteeseesi. Omassa tietokoneessa / Resurssienhallinnassa sinulla pitäisi näkyä laitteesi vaikka se on TWRP recoveryssä, sillä se tukee tiedostojen lähettämistä.  
-![xiaomi.eu rom](https://goo.gl/mjK4IL)
+1. Lataa ja siirrä lataamasi [Xiaomi.eu rom](https://xiaomi.eu/community/link-forums/rom-downloads.73/) laitteeseesi. Omassa tietokoneessa / Resurssienhallinnassa sinulla pitäisi näkyä laitteesi vaikka se on TWRP recoveryssä, sillä se tukee tiedostojen lähettämistä.
 1. Valitse TWRP Recoveryssä "Install" ja selaa sieltä 'sdcard' kansio, jossa tiedoston pitäisi olla. Klikkaa tiedostoa ja pyyhkäise sen jälkeen "Swipe to confirm Flash".
 1. Odota, kunnes asennus loppuu ja valitse "Wipe cache/dalvik" > "Swipe to Wipe" > "Reboot System".
 1. Valitse haluatko asentaa TWRP sovelluksen laitteellesi ja asennetaanko se järjestelmäsovelluksena, itse otan nämä valinnat pois ja valitse "Do not install" ja sen jälkeen "Reboot".
