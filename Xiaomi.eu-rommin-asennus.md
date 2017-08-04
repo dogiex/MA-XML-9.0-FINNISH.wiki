@@ -11,7 +11,7 @@
 1. Asenna uusin MIUI versio laitteellesi
    1. Lataa [MiFlashTool](http://api.en.miui.com/url/MiFlashTool) koneellesi ja asenna se.  
    1. [Siirry](http://en.miui.com/download.html) seuraavaksi lataamaan uusin versio MIUI:sta. Valitse sivuilta ensin laitteesi malli ja sen jälkeen "Flashing Guide" ja sitten "Fastboot Update":  
-   1. Selaa listalta oma laitteesi (tässä esimerkissä siis Mi3) ja lataa tiedosto. Suosittelen lataamaan China Developer Version, koska sillä lukituksen poisto toimii varmemmin. Global versiolla (developer tai stable) tämä nykyään toimii myös, joten päätös on sinun.
+   1. Selaa listalta oma laitteesi ja lataa tiedosto. Suosittelen lataamaan China Developer Version, koska sillä lukituksen poisto toimii varmemmin. Global versiolla (developer tai stable) tämä nykyään toimii myös, joten päätös on sinun.
    1. Seuraa sivulla olevia muita ohjeita ja suorita asennus loppuun.
 
 1. Avaa bootloader
