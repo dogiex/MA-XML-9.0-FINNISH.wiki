@@ -32,13 +32,13 @@ Seuraa sivulla olevia muita ohjeita ja suorita asennus loppuun.
 
 ## 5. Avaa bootloader
 1. Kirjaudu laitteellasi Mi Accounttiin, jossa haluat avata bootloaderin
-2. Mene puhelimen asetuksissa seuraavaan polkuun: Settings > About phone, ota kehittäjäasetukset käyttöön napauttamalla 'MIUI version' kohtaa monta kertaa. Tämän jälkeen mene Settings > Additional settings > Developer options > Mi Unlock status, ja lisää Mi Accounttisi ja laitteesi.
-3. Lataa, asenna ja käynnistä unlocker ohjelma PC-tietokoneellasi [täältä](http://en.miui.com/unlock/download_en.html). Kirjaudu sisään Mi Accountillasi ohjelmassa.
-4. Käynnistä laitteesi fastboot-tilaan pitämällä Virtapainiketta ja Äänenvoimakkuus- painiketta pohjassa kunnes Mi-logo ilmestyy näytölle. Päästä Virtapainike irti, mutta pidä vielä Äänenvoimakkuus- painiketta pohjassa, kunnes olet fastboot-tilassa. Tämän jälkeen yhdistä laite tietokoneeseesi.
-5. Seuraa unlocker ohjelmassa ilmestyviä ohjeita ja avaa laitteesi bootloader.
-6. Valmista tuli!
-7. Jos ohjelma kertoo, "binding time is too short", kun yrität avata lukitusta, [kokeile vanhempaa Mi Unlock ohjelmaa](https://drive.google.com/open?id=0B9wtW2KGOf0RYWhLNG9ybWM3OG8).
-8. Käynnistä laite uudelleen.  
+1. Mene puhelimen asetuksissa seuraavaan polkuun: Settings > About phone, ota kehittäjäasetukset käyttöön napauttamalla 'MIUI version' kohtaa monta kertaa. Tämän jälkeen mene Settings > Additional settings > Developer options > Mi Unlock status, ja lisää Mi Accounttisi ja laitteesi.
+1. Lataa, asenna ja käynnistä unlocker ohjelma PC-tietokoneellasi [täältä](http://en.miui.com/unlock/download_en.html). Kirjaudu sisään Mi Accountillasi ohjelmassa.
+1. Käynnistä laitteesi fastboot-tilaan pitämällä Virtapainiketta ja Äänenvoimakkuus- painiketta pohjassa kunnes Mi-logo ilmestyy näytölle. Päästä Virtapainike irti, mutta pidä vielä Äänenvoimakkuus- painiketta pohjassa, kunnes olet fastboot-tilassa. Tämän jälkeen yhdistä laite tietokoneeseesi.
+1. Seuraa unlocker ohjelmassa ilmestyviä ohjeita ja avaa laitteesi bootloader.
+1. Valmista tuli!
+1. Jos ohjelma kertoo, "binding time is too short", kun yrität avata lukitusta, [kokeile vanhempaa Mi Unlock ohjelmaa](https://drive.google.com/open?id=0B9wtW2KGOf0RYWhLNG9ybWM3OG8).
+1. Käynnistä laite uudelleen.  
 [Lähde](https://www.reddit.com/r/Xiaomi/wiki/advanced/bootloader)
 
 ## 6. Asenna ADB, Fastboot ja Ajurit
@@ -47,33 +47,33 @@ Seuraa [tässä sivustolla](https://forum.xda-developers.com/showthread.php?t=25
 ## 7. Asenna TWRP Recovery ja Xiaomi.eu rom
 1. Lataa tietokoneellesi official TWRP Recovery osoitteesta [https://twrp.me/](https://twrp.me/).  
 ![Cancro TWRP Recovery download](https://goo.gl/m4rxW1)
-2. Mene takaisin laitteesi asetuksiin: Settings > Additional settings > Developer options ja ota USB-vianetsintä (USB-debug) käyttöön.
-3. Jos laitteesi kysyy sallitaanko USB-debugging, valitse "OK".
-4. Ota Fastboot-mode ja/tai OEM-unlock käyttöön, mikäli on.
-5. Avaa tietokoneeltasi se kansio, johon tallensit twrp recovery tiedoston ja nimeä tiedosto uudelleen "twrp.img", jotta se on helpompi kirjoittaa.
-6. Klikkaa tyhjää kohtaa kansiossa ja paina SHIFT+ hiiren oikea painike, jotta tulee valikko esiin jossa lukee avaa komentokehoite tähän (esimerkissä käytetään PowerShelliä).  
+1. Mene takaisin laitteesi asetuksiin: Settings > Additional settings > Developer options ja ota USB-vianetsintä (USB-debug) käyttöön.
+1. Jos laitteesi kysyy sallitaanko USB-debugging, valitse "OK".
+1. Ota Fastboot-mode ja/tai OEM-unlock käyttöön, mikäli on.
+1. Avaa tietokoneeltasi se kansio, johon tallensit twrp recovery tiedoston ja nimeä tiedosto uudelleen "twrp.img", jotta se on helpompi kirjoittaa.
+1. Klikkaa tyhjää kohtaa kansiossa ja paina SHIFT+ hiiren oikea painike, jotta tulee valikko esiin jossa lukee avaa komentokehoite tähän (esimerkissä käytetään PowerShelliä).  
 ![Valikko](https://goo.gl/Jtobpn)
-7. Testaa yhteyttä laitteellesi antamalla komento: adb devices  
+1. Testaa yhteyttä laitteellesi antamalla komento: adb devices  
 ![adb devices](https://goo.gl/DXD8oe)
-8. Mikäli se näyttää yllä mainitulta kuvalta, tietokoneesi tunnistaa laitteen ja voit jatkaa eteenpäin.
-9. Käynnistä laite takaisin fastboot tilaan jo mainittujen ohjeiden mukaisesti tai antamalla komento: adb reboot bootloader, jos laite vain käynnistyy uudelleen, käynnistä laite uudelleen fastboot-tilaan manuaalisesti.
-10. Anna komentokehotteessa komento: fastboot devices  
-![Fastboot devices](https://goo.gl/URDb3N)
-11. Jos komentokehote ilmoittaa ylläolevan kuvan mukaan, voit jatkaa.
-12. Asenna TWRP laitteelle antamalla komento: fastboot flash recovery twrp.img  
+1. Mikäli se näyttää yllä mainitulta kuvalta, tietokoneesi tunnistaa laitteen ja voit jatkaa eteenpäin.
+1. Käynnistä laite takaisin fastboot tilaan jo mainittujen ohjeiden mukaisesti tai antamalla komento: adb reboot bootloader, jos laite vain käynnistyy uudelleen, käynnistä laite uudelleen fastboot-tilaan manuaalisesti.
+1. Anna komentokehotteessa komento: fastboot devices  
+![Fastboot devices](https://www.androidcentral.com/sites/androidcentral.com/files/styles/w680h550/public/postimages/9274/fastboot-devices.jpg)
+1. Jos komentokehote ilmoittaa ylläolevan kuvan mukaan, voit jatkaa.
+1. Asenna TWRP laitteelle antamalla komento: fastboot flash recovery twrp.img  
 ![flash twrp](https://goo.gl/Kex0p8)
-13. Tämän jälkeen sinun täytyy käynnistää suoraan twrp recoveryyn kulkematta käyttöjärjestelmän kautta, muuten MIUI:n oma recovery korvaa TWRP recoveryn. Käynnistä laite recoveryyn painamalla Äänenvoimakkuus+ painiketta ja Virtapainiketta samanaikaisesti niin kauan, kuin näet Mi-logon ilmestyvän ruudulle ja sen jälkeen päästä irti Virtapainikkeesta, mutta paina vielä Äänenvoimakkuus+ painiketta niin kauan, kun TWRP recovery ilmestyy.
-14. Jos TWRP recovery kysyy system modificationista jotain, valitse valintaruutu, "do not show this again" ja pyyhkäise "Swipe for modifications".
-15. Muista ottaa varmuuskopio (Backup) koko laitteestasi ja siirrä se tietokoneellesi, mikäli tälle on tarve (huom. laitteesi tiedostot katoaa sisäiseltä tallennustilalta).
-16. Mene Wipe valikkoon ja sieltä Format Data, kirjoita "yes", jolloin kaikki sisäinen tallennustilasi formatoituu eli poistetaan. Menetät siis kaikki tiedot, mitä laitteen sisäisellä tallennustilalla on. Tämä ei poista sd-kortillasi olevia tiedostoja. Paina näytöllä olevaa kotipainiketta ja valitse "Reboot" ja "Recovery". Laite täytyy käynnistää uudelleen recovery tilaan. Mikäli tämä painike ei toiminut, tee se käsin käyttäen Äänenvoimakkuus+ ja Virtapainikkeita.
-17. Tässä vaiheessa viimeistään recoveryn pitäisi kysyä "Keep System Read only?", valitse "Never show this screen during boot again" ja pyyhkäise "Swipe to Allow Modifications".
-18. Lataa ja siirrä lataamasi [Xiaomi.eu rom](https://xiaomi.eu/community/link-forums/rom-downloads.73/) laitteeseesi. Omassa tietokoneessa / Resurssienhallinnassa sinulla pitäisi näkyä laitteesi vaikka se on TWRP recoveryssä, sillä se tukee tiedostojen lähettämistä.  
+1. Tämän jälkeen sinun täytyy käynnistää suoraan twrp recoveryyn kulkematta käyttöjärjestelmän kautta, muuten MIUI:n oma recovery korvaa TWRP recoveryn. Käynnistä laite recoveryyn painamalla Äänenvoimakkuus+ painiketta ja Virtapainiketta samanaikaisesti niin kauan, kuin näet Mi-logon ilmestyvän ruudulle ja sen jälkeen päästä irti Virtapainikkeesta, mutta paina vielä Äänenvoimakkuus+ painiketta niin kauan, kun TWRP recovery ilmestyy.
+1. Jos TWRP recovery kysyy system modificationista jotain, valitse valintaruutu, "do not show this again" ja pyyhkäise "Swipe for modifications".
+1. Muista ottaa varmuuskopio (Backup) koko laitteestasi ja siirrä se tietokoneellesi, mikäli tälle on tarve (huom. laitteesi tiedostot katoaa sisäiseltä tallennustilalta).
+1. Mene Wipe valikkoon ja sieltä Format Data, kirjoita "yes", jolloin kaikki sisäinen tallennustilasi formatoituu eli poistetaan. Menetät siis kaikki tiedot, mitä laitteen sisäisellä tallennustilalla on. Tämä ei poista sd-kortillasi olevia tiedostoja. Paina näytöllä olevaa kotipainiketta ja valitse "Reboot" ja "Recovery". Laite täytyy käynnistää uudelleen recovery tilaan. Mikäli tämä painike ei toiminut, tee se käsin käyttäen Äänenvoimakkuus+ ja Virtapainikkeita.
+1. Tässä vaiheessa viimeistään recoveryn pitäisi kysyä "Keep System Read only?", valitse "Never show this screen during boot again" ja pyyhkäise "Swipe to Allow Modifications".
+1. Lataa ja siirrä lataamasi [Xiaomi.eu rom](https://xiaomi.eu/community/link-forums/rom-downloads.73/) laitteeseesi. Omassa tietokoneessa / Resurssienhallinnassa sinulla pitäisi näkyä laitteesi vaikka se on TWRP recoveryssä, sillä se tukee tiedostojen lähettämistä.  
 ![xiaomi.eu rom](https://goo.gl/mjK4IL)
-19. Valitse TWRP Recoveryssä "Install" ja selaa sieltä 'sdcard' kansio, jossa tiedoston pitäisi olla. Klikkaa tiedostoa ja pyyhkäise sen jälkeen "Swipe to confirm Flash".
-20. Odota, kunnes asennus loppuu ja valitse "Wipe cache/dalvik" > "Swipe to Wipe" > "Reboot System".
-21. Valitse haluatko asentaa TWRP sovelluksen laitteellesi ja asennetaanko se järjestelmäsovelluksena, itse otan nämä valinnat pois ja valitse "Do not install" ja sen jälkeen "Reboot".
-22. Odota, että laite käynnistyy käyttöjärjestelmään. Tässä saattaa kestää jopa 20 minuuttia, joten ole kärsivällinen.
-23. Se on siinä! 😄 
+1. Valitse TWRP Recoveryssä "Install" ja selaa sieltä 'sdcard' kansio, jossa tiedoston pitäisi olla. Klikkaa tiedostoa ja pyyhkäise sen jälkeen "Swipe to confirm Flash".
+1. Odota, kunnes asennus loppuu ja valitse "Wipe cache/dalvik" > "Swipe to Wipe" > "Reboot System".
+1. Valitse haluatko asentaa TWRP sovelluksen laitteellesi ja asennetaanko se järjestelmäsovelluksena, itse otan nämä valinnat pois ja valitse "Do not install" ja sen jälkeen "Reboot".
+1. Odota, että laite käynnistyy käyttöjärjestelmään. Tässä saattaa kestää jopa 20 minuuttia, joten ole kärsivällinen.
+1. Se on siinä! 😄 
 
 ## 8. Käyttöjärjestelmän päivittäminen
 Lataat vain uuden version Xiaomi.eu sivustolta ja siirrät sen laitteellesi. Avaat Päivittäjä-sovelluksen ja sovelluksen valikosta (oikea yläkulma) valitse päivityspaketti ja valitse lataamasi tiedosto ja asennus scripti hoitaa loput. Jos jostain syystä laite vain käynnistyy uudelleen käyttöjärjestelmään tai pelkästään TWRP recoveryyn eikä asennusta suoriteta automaattisesti, voit tehdä sen manuaalisesti noudattamalla yllämainittujen ohjeiden kohtien 18.-20. mukaisesti.
