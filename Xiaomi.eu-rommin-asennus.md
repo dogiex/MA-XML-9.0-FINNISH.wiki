@@ -63,6 +63,7 @@
 
 1. Käyttöjärjestelmän päivittäminen
    1. Lataa laitteellasi uusi versio [Xiaomi.eu](https://xiaomi.eu/community/link-forums/rom-downloads.73/) sivulta
+   1. Vertaa ja tarkista lataamaltasi sivustolta saatua MD5 checksum numeroa lataamasi tiedoston kanssa. Androidille on MD5 checker sovellus tai PC:lle saat ladattua Hashmyfiles nimisen ohjelman, jos numerot eivät täsmää, lataa asennustiedosto uudelleen, sillä se on silloin korruptoitunut. Kun MD5 numerot täsmäävät, on turvallista asentaa päivitys
    1. Avaa Päivittäjäsovellus tai mene Tietoja laitteesta osioon Asetuksissa ja napauta Järjestelmäpäivitykset -painiketta
    1. Oikeasta yläkulmasta paina valikko auki ja valitse 'Valitse päivityspaketti' ja selaa tallentamasi tiedoston polkuun ja valitse tiedosto
    1. Asennusscripti hoitaa loput, joten odottele rauhassa, kunnes olet takaisin käyttöjärjestelmässä
