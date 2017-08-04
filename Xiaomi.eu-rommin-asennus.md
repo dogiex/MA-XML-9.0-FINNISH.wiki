@@ -54,7 +54,9 @@
 
 1. Xiaomi.eu rommin asentaminen
    1. Ennen asentamista, varmista, että laitteessasi on vähintään 50% akkua jäljellä, ja että se on latauksessa.
-   1. Lataa ja siirrä lataamasi [Xiaomi.eu rom](https://xiaomi.eu/community/link-forums/rom-downloads.73/) laitteeseesi. Omassa tietokoneessa / Resurssienhallinnassa sinulla pitäisi näkyä laitteesi vaikka se on TWRP recoveryssä, sillä se tukee tiedostojen lähettämistä.
+   1. Lataa [Xiaomi.eu rom](https://xiaomi.eu/community/link-forums/rom-downloads.73/).
+   1. Vertaa ja tarkista lataamaltasi sivustolta saatua MD5 checksum numeroa lataamasi tiedoston kanssa. Androidille on MD5 checker sovellus tai PC:lle saat ladattua Hashmyfiles nimisen ohjelman, jos numerot eivät täsmää, lataa asennustiedosto uudelleen, sillä se on silloin korruptoitunut. Kun MD5 numerot täsmäävät, on se turvallista asentaa
+   1. Siirrä ladattu tiedosto laitteesi juurihakemistoon. Omassa tietokoneessa / Resurssienhallinnassa pitäisi näkyä laitteesi vaikka se on TWRP recoveryssä, sillä se tukee tiedostojen lähettämistä (MTP).
    1. Valitse TWRP Recoveryssä "Install" ja selaa sieltä 'sdcard' kansio, jossa tiedoston pitäisi olla. Klikkaa tiedostoa ja pyyhkäise sen jälkeen "Swipe to confirm Flash".
    1. Odota, kunnes asennus loppuu ja valitse "Wipe cache/dalvik" > "Swipe to Wipe" > "Reboot System".
    1. Valitse haluatko asentaa TWRP sovelluksen laitteellesi ja asennetaanko se järjestelmäsovelluksena, itse otan nämä valinnat pois ja valitse "Do not install" ja sen jälkeen "Reboot".
