@@ -9,7 +9,7 @@
    1. Hakemuksen käsittely saattaa kestää muutamasta minuutista jopa useaan päivään, joten älä saa sydänkohtausta, jos et saa mitään vastausta heiltä heti. Saat ensin kuitenkin vahvistusviestin tästä, jonka jälkeen seuraava viesti pitäisi olla joko hyväksyminen tai hylkääminen. Kun olet saanut hyväksynnän, voit huokaista helpotuksesta, sillä tätä kohtaa ei tarvitse enää käyttäjätililläsi tehdä.
 
 1. Asenna uusin MIUI versio laitteellesi
-   1. [Siirry](http://en.miui.com/download.html) seuraavaksi lataamaan uusin versio MIUI:sta. Valitse sivuilta ensin laitteesi malli ja sen jälkeen "Flashing Guide" ja sitten "Fastboot Update":
+   1. [Siirry](http://en.miui.com/download.html) seuraavaksi lataamaan uusin versio MIUI:sta. Valitse sivuilta ensin laitteesi malli ja sen jälkeen "Flashing Guide" ja sitten "Fastboot Update".
    1. Selaa listalta oma laitteesi ja lataa tiedosto. Suosittelen lataamaan China Developer Version, koska sillä lukituksen poisto toimii varmemmin. Global versiolla (developer tai stable) tämä nykyään toimii myös, joten päätös on sinun.
    1. Seuraa sivulla olevia muita ohjeita ja suorita asennus loppuun.
 
