@@ -59,7 +59,7 @@ Seuraa [tässä sivustolla](https://forum.xda-developers.com/showthread.php?t=25
 1. Käynnistä laite takaisin fastboot tilaan jo mainittujen ohjeiden mukaisesti tai antamalla komento: adb reboot bootloader, jos laite vain käynnistyy uudelleen, käynnistä laite uudelleen fastboot-tilaan manuaalisesti.
 1. Anna komentokehotteessa komento: fastboot devices  
 ![Fastboot devices](https://www.androidcentral.com/sites/androidcentral.com/files/styles/w680h550/public/postimages/9274/fastboot-devices.jpg)
-1. Jos komentokehote ilmoittaa ylläolevan kuvan mukaan, voit jatkaa.
+1. Jos komentokehote ilmoittaa laitteen sarjakoodin ja sen perässä lukee 'fastboot', voit jatkaa.
 1. Asenna TWRP laitteelle antamalla komento: fastboot flash recovery twrp.img  
 ![flash twrp](https://goo.gl/Kex0p8)
 1. Tämän jälkeen sinun täytyy käynnistää suoraan twrp recoveryyn kulkematta käyttöjärjestelmän kautta, muuten MIUI:n oma recovery korvaa TWRP recoveryn. Käynnistä laite recoveryyn painamalla Äänenvoimakkuus+ painiketta ja Virtapainiketta samanaikaisesti niin kauan, kuin näet Mi-logon ilmestyvän ruudulle ja sen jälkeen päästä irti Virtapainikkeesta, mutta paina vielä Äänenvoimakkuus+ painiketta niin kauan, kun TWRP recovery ilmestyy.
