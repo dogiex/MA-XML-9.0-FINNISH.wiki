@@ -37,7 +37,7 @@
    1. Avaa tietokoneeltasi se kansio, johon tallensit twrp recovery tiedoston ja nimeä tiedosto uudelleen "twrp.img", jotta se on helpompi kirjoittaa.
    1. Klikkaa tyhjää kohtaa kansiossa ja paina SHIFT+ hiiren oikea painike, jotta tulee valikko esiin jossa lukee avaa komentokehoite tähän.  
    1. Testaa yhteyttä laitteellesi antamalla komento: adb devices  
-![adb devices](https://drive.google.com/file/d/0B4i4ubJjwVJTTnJ0QjV2eVR0RkU/view?usp=sharing)
+![adb devices](https://goo.gl/photos/YFrALYSotUMku4ae7)
    1. Jos komentokehotteessa näkyy sarjakoodi ja sen perässä 'unauthorized', tietokoneesi tunnistaa laitteen, mutta joudut hyväksymään laitteessasi olevan pyynnön ottaa komentoja vastaan. Vahvista vain laitteeltasi 'OK' painiketta ja anna komento 'abd devices' uudelleen.
    1. Jos komentokehotteessa näkyy nyt sarjakoodi ja sen perässä 'device', voit jatkaa.
 ![adb devices](https://drive.google.com/file/d/0B4i4ubJjwVJTcHQ2RGpWQm9acVk/view?usp=sharing)
