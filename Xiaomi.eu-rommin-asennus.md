@@ -1,19 +1,19 @@
-1. Tee Xiaomi tili
+1. **Tee Xiaomi tili**
    1. Nykyään Xiaomi lukitsee kaikkien uusien laitteidensa bootloaderin, eli et voi asentaa laitteelle custom rommia (esim. xiaomi.eu rommia) ilman, että avaat tämän lukituksen. Jotta voit avata lukituksen sinulla täytyy ensin olla xiaomille tili (Mi Account). Luo siis tili ensin osoitteessa [en.miui.com](http://en.miui.com).
 
-1. Täytä tilisi turvallisuustiedot
+1. **Täytä tilisi turvallisuustiedot**
    1. Kirjaudu xiaomin foorumeille ja täytä tilisi puuttuvat turvallisuustiedot.
 
-1. Lähetä lukituksen poistopyyntö (bootloader unlock request)
+1. **Lähetä lukituksen poistopyyntö (bootloader unlock request)**
    1. Mene sivustolle [http://en.miui.com/unlock/](http://en.miui.com/unlock/) ja pyydä tilillesi lukituksen poistoa. Huomaa, että tämä pyyntö on tilikohtainen, ei laitekohtainen, eli tämän sinun täytyy tehdä vain kerran per käyttäjätili. Kun olet tehnyt tämän, ei sinun tarvitse tätä tehdä enää ikinä. Kun pyydät lukituksen poistoa, ole rehellinen ja kerro miksi haluat poistaa lukituksen. Valehtelu tai copy+paste toiselta keskustelufoorumilta ei ole hyvä juttu ja pahimmassa tapauksessa Xiaomi saattaa jopa hylätä hakemuksesi.
    1. Hakemuksen käsittely saattaa kestää muutamasta minuutista jopa useaan päivään, joten älä saa sydänkohtausta, jos et saa mitään vastausta heiltä heti. Saat ensin kuitenkin vahvistusviestin tästä, jonka jälkeen seuraava viesti pitäisi olla joko hyväksyminen tai hylkääminen. Kun olet saanut hyväksynnän, voit huokaista helpotuksesta, sillä tätä kohtaa ei tarvitse enää käyttäjätililläsi tehdä.
 
-1. Asenna uusin MIUI versio laitteellesi
+1. **Asenna uusin MIUI versio laitteellesi**
    1. [Siirry](http://en.miui.com/download.html) seuraavaksi lataamaan uusin versio MIUI:sta. Valitse sivuilta ensin laitteesi malli ja sen jälkeen "Flashing Guide" ja sitten "Fastboot Update".
    1. Selaa listalta oma laitteesi ja lataa tiedosto. Suosittelen lataamaan China Developer Version, koska sillä lukituksen poisto toimii varmemmin. Global versiolla (developer tai stable) tämä nykyään toimii myös, joten päätös on sinun.
    1. Seuraa sivulla olevia muita ohjeita ja suorita asennus loppuun.
 
-1. Avaa bootloader
+1. **Avaa bootloader**
    1. Jos laitteessasi bootloader ei ole lukittu (vanhemmat Xiaomin laitteet), voit ohittaa kokonaan tämän vaiheen. Bootloader lukituksen voit tarkistaa [Xiaomi.eu Device List kuvasta](https://xiaomi.eu/community/link-forums/rom-downloads.73/). 
    1. Kirjaudu laitteellasi Mi Accounttiin, jolla haluat avata laitteen bootloaderin
    1. Mene puhelimen asetuksissa seuraavaan polkuun: Settings > About phone, ota kehittäjäasetukset (Developer options) käyttöön napauttamalla 'MIUI version' kohtaa monta kertaa. Tämän jälkeen mene Settings > Additional settings > Developer options > Mi Unlock status, ja lisää Mi Accounttisi ja laitteesi.
@@ -26,10 +26,10 @@
    1. Käynnistä laite uudelleen.  
 [Lähde](https://www.reddit.com/r/Xiaomi/wiki/advanced/bootloader)
 
-1. Asenna ADB, Fastboot ja Ajurit
+1. **Asenna ADB, Fastboot ja Ajurit**
    1. Seuraa [tällä sivustolla](https://forum.xda-developers.com/showthread.php?t=2588979) olevia ohjeita.
 
-1. Asenna TWRP Recovery
+1. **Asenna TWRP Recovery**
    1. Lataa tietokoneellesi official TWRP Recovery osoitteesta [https://twrp.me/](https://twrp.me/).  
    1. Mene takaisin laitteesi asetuksiin: Settings > Additional settings > Developer options ja ota USB-vianetsintä (USB-debug) käyttöön.
    1. Jos laitteesi kysyy sallitaanko USB-debugging, valitse "OK".
@@ -52,7 +52,7 @@
    1. Mene Wipe valikkoon ja sieltä Format Data, kirjoita 'yes', jolloin kaikki sisäinen tallennustilasi formatoituu eli poistetaan. Menetät siis kaikki tiedot, mitä laitteen sisäisellä tallennustilalla on. Tämä ei poista sd-kortillasi olevia tiedostoja. Paina näytöllä olevaa kotipainiketta ja valitse 'Reboot' ja 'Recovery'. Laite täytyy käynnistää uudelleen recovery tilaan. Mikäli tämä painike ei toiminut, tee se käsin käyttäen Äänenvoimakkuus+ ja Virtapainikkeita.
    1. Tässä vaiheessa viimeistään recoveryn pitäisi kysyä 'Keep System Read only?', valitse 'Never show this screen during boot again' ja pyyhkäise 'Swipe to Allow Modifications'.
 
-1. Xiaomi.eu rommin asentaminen
+1. **Xiaomi.eu rommin asentaminen**
    1. Ennen asentamista, varmista, että laitteessasi on vähintään 50% akkua jäljellä, ja että se on latauksessa.
    1. Lataa [Xiaomi.eu rom](https://xiaomi.eu/community/link-forums/rom-downloads.73/).
    1. Vertaa ja tarkista lataamaltasi sivustolta saatua MD5 checksum numeroa lataamasi tiedoston kanssa. Androidille on MD5 checker sovellus tai PC:lle saat ladattua Hashmyfiles nimisen ohjelman, jos numerot eivät täsmää, lataa asennustiedosto uudelleen, sillä se on silloin korruptoitunut. Kun MD5 numerot täsmäävät, on se turvallista asentaa
@@ -63,7 +63,7 @@
    1. Odota, että laite käynnistyy käyttöjärjestelmään. Ensin tulee näkyviin Mi Logo ja sen alle hetken kuluttua valkoinen latausviiva, jonka loputtua käyttöjärjestelmä käynnistyy. Tässä saattaa kestää jopa 20 minuuttia, joten ole kärsivällinen.
    1. Se on siinä! 😄 
 
-1. Käyttöjärjestelmän päivittäminen
+1. **Käyttöjärjestelmän päivittäminen**
    1. **Xiaomi.eu:n MIUI 9 versio tuo mukanaan kauan toivotun OTA-päivitykset, jolloin päivitykset tulevat automaattisesti jatkossa, mutta voit ne asentaa myös manuaalisesti allaolevien ohjeiden mukaan**.
    1. Lataa laitteellasi uusi versio [Xiaomi.eu](https://xiaomi.eu/community/link-forums/rom-downloads.73/) sivulta
    1. Vertaa ja tarkista lataamaltasi sivustolta saatua MD5 checksum numeroa lataamasi tiedoston kanssa. Androidille on MD5 checker sovellus tai PC:lle saat ladattua Hashmyfiles nimisen ohjelman, jos numerot eivät täsmää, lataa asennustiedosto uudelleen, sillä se on silloin korruptoitunut. Kun MD5 numerot täsmäävät, on turvallista asentaa päivitys
