@@ -1,3 +1,4 @@
+### Huom en ota minkäänlaista vastuuta laitteestasi, noudatat näitä ohjeita omalla vastuulla
 1. **Tee Xiaomi tili**
    1. Nykyään Xiaomi lukitsee kaikkien uusien laitteidensa bootloaderin, eli et voi asentaa laitteelle custom rommia (esim. xiaomi.eu rommia) ilman, että avaat tämän lukituksen. Jotta voit avata lukituksen sinulla täytyy ensin olla xiaomille tili (Mi Account). Luo siis tili ensin osoitteessa [en.miui.com](http://en.miui.com).
 
