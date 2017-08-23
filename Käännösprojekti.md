@@ -1,5 +1,6 @@
 # Työn alla
 * Cit.apk
+* MiuiVideoLeo.apk
 * Teleservice.apk osittain vielä jäljellä
 * XiaomiAuthenticator.apk
 * YellowPage.apk
