@@ -1,7 +1,6 @@
 # Työn alla
 * Cit.apk
 * PersonalAssistant.apk
-* PersonalAssistantPlugin.apk
 * Teleservice.apk osittain vielä jäljellä
 * XiaomiAuthenticator.apk
 * YellowPage.apk
@@ -76,6 +75,7 @@
 * Notes.apk
 * PackageInstaller.apk
 * PaymentService.apk
+* PersonalAssistantPlugin.apk
 * PowerKeeper.apk
 * PrintSpooler.apk
 * Provision.apk
