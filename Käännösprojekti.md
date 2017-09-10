@@ -1,5 +1,7 @@
 # Työn alla
 * Cit.apk
+* PersonalAssistant.apk
+* PersonalAssistantPlugin.apk
 * Teleservice.apk osittain vielä jäljellä
 * XiaomiAuthenticator.apk
 * YellowPage.apk
