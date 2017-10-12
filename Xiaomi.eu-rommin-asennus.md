@@ -18,6 +18,7 @@
    1. Jos laitteessasi bootloader ei ole lukittu (vanhemmat Xiaomin laitteet), voit ohittaa kokonaan tämän vaiheen. Bootloader lukituksen voit tarkistaa [Xiaomi.eu Device List kuvasta](https://xiaomi.eu/community/link-forums/rom-downloads.73/). 
    1. Kirjaudu laitteellasi Mi Accounttiin, jolla haluat avata laitteen bootloaderin
    1. Mene puhelimen asetuksissa seuraavaan polkuun: Settings > About phone, ota kehittäjäasetukset (Developer options) käyttöön napauttamalla 'MIUI version' kohtaa monta kertaa. Tämän jälkeen mene Settings > Additional settings > Developer options > Mi Unlock status, ja lisää Mi Accounttisi ja laitteesi.
+      1. Jos laitteesi ilmoittaa 'Can't connect to server', kokeile yhdistää laitteellasi kiinaan VPN:n-yhteyden avulla ja yritä uudelleen.
    1. Lataa, asenna ja käynnistä unlocker ohjelma PC-tietokoneellasi [täältä](http://en.miui.com/unlock/download_en.html). Kirjaudu sisään Mi Accountillasi ohjelmassa.
    1. Käynnistä laitteesi fastboot-tilaan pitämällä Virtapainiketta ja Äänenvoimakkuus- painiketta pohjassa kunnes Mi-logo ilmestyy näytölle. Päästä Virtapainike irti, mutta pidä vielä Äänenvoimakkuus- painiketta pohjassa, kunnes olet fastboot-tilassa. Tämän jälkeen yhdistä laite tietokoneeseesi.
    1. Seuraa unlocker ohjelmassa ilmestyviä ohjeita ja avaa laitteesi bootloader.
