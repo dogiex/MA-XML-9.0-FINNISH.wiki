@@ -44,14 +44,14 @@
    1. Jos komentokehotteessa näkyy nyt sarjakoodi ja sen perässä 'device', voit jatkaa.  
 [Linkki kuvaan](https://drive.google.com/file/d/0B4i4ubJjwVJTcHQ2RGpWQm9acVk/view?usp=sharing)
    1. Käynnistä laite takaisin fastboot tilaan jo mainittujen ohjeiden mukaisesti tai antamalla komento: `adb reboot bootloader`, jos laite vain käynnistyy uudelleen, käynnistä laite uudelleen fastboot-tilaan manuaalisesti.
-   1. Anna komentokehotteessa komento: 'fastboot devices'  
+   1. Anna komentokehotteessa komento: `fastboot devices`  
 ![Fastboot devices](https://www.androidcentral.com/sites/androidcentral.com/files/styles/w680h550/public/postimages/9274/fastboot-devices.jpg)
    1. Jos komentokehote ilmoittaa laitteen sarjakoodin ja sen perässä lukee 'fastboot', voit jatkaa.
    1. Asenna TWRP laitteelle antamalla komento: `fastboot flash recovery twrp.img`  
    1. Tämän jälkeen sinun täytyy käynnistää suoraan twrp recoveryyn kulkematta käyttöjärjestelmän kautta, muuten MIUI:n oma recovery korvaa TWRP recoveryn. Käynnistä laite recoveryyn painamalla Äänenvoimakkuus+ painiketta ja Virtapainiketta samanaikaisesti niin kauan, kuin näet Mi-logon ilmestyvän ruudulle ja sen jälkeen päästä irti Virtapainikkeesta, mutta paina vielä Äänenvoimakkuus+ painiketta niin kauan, kun TWRP recovery ilmestyy. Jos vahingossa joudut käyttöjärjestelmään, joudut asentamaan twrp recoveryn uudelleen edellä mainitun ohjeen mukaisesti.
    1. Jos TWRP recovery kysyy system modificationista jotain, valitse valintaruutu, 'do not show this again' ja pyyhkäise 'Swipe for modifications'.
    1. Muista ottaa varmuuskopio (Backup) koko laitteestasi ja siirrä se tietokoneellesi, mikäli tälle on tarve (huom. laitteesi tiedostot katoaa sisäiseltä tallennustilalta).
-   1. Mene Wipe valikkoon ja sieltä Format Data, kirjoita 'yes', jolloin kaikki sisäinen tallennustilasi formatoituu eli poistetaan. Menetät siis kaikki tiedot, mitä laitteen sisäisellä tallennustilalla on. Tämä ei poista sd-kortillasi olevia tiedostoja. Paina näytöllä olevaa kotipainiketta ja valitse 'Reboot' ja 'Recovery'. Laite täytyy käynnistää uudelleen recovery tilaan. Mikäli tämä painike ei toiminut, tee se käsin käyttäen Äänenvoimakkuus+ ja Virtapainikkeita.
+   1. Mene Wipe valikkoon ja sieltä Format Data, kirjoita `yes`, jolloin kaikki sisäinen tallennustilasi formatoituu eli poistetaan. Menetät siis kaikki tiedot, mitä laitteen sisäisellä tallennustilalla on. Tämä ei poista SD-kortillasi olevia tiedostoja. Paina näytöllä olevaa kotipainiketta ja valitse `Reboot` ja `Recovery`. Laite täytyy käynnistää uudelleen recoverytilaan. Mikäli tämä painike ei toiminut, tee se käsin käyttäen Äänenvoimakkuus+ ja Virtapainikkeita.
    1. Tässä vaiheessa viimeistään recoveryn pitäisi kysyä 'Keep System Read only?', valitse 'Never show this screen during boot again' ja pyyhkäise 'Swipe to Allow Modifications'.
 
 1. **Xiaomi.eu rommin asentaminen**
@@ -66,7 +66,7 @@
    1. Se on siinä! 😄 
 
 1. **Käyttöjärjestelmän päivittäminen**
-   1. **Xiaomi.eu:n MIUI 9 versio tuo mukanaan kauan toivotun OTA-päivitykset, jolloin päivitykset tulevat automaattisesti jatkossa, mutta voit ne asentaa myös manuaalisesti allaolevien ohjeiden mukaan**.
+   1. **Xiaomi.eu:n MIUI 9 versio tuo mukanaan kauan toivotun OTA-päivityksen, jolloin päivitykset tulevat automaattisesti jatkossa, mutta voit ne asentaa myös manuaalisesti allaolevien ohjeiden mukaan**.
    1. Lataa laitteellasi uusi versio [Xiaomi.eu](https://xiaomi.eu/community/link-forums/rom-downloads.73/) sivulta
    1. Vertaa ja tarkista lataamaltasi sivustolta saatua MD5 checksum numeroa lataamasi tiedoston kanssa. Androidille on MD5 checker sovellus tai PC:lle saat ladattua Hashmyfiles nimisen ohjelman, jos numerot eivät täsmää, lataa asennustiedosto uudelleen, sillä se on silloin korruptoitunut. Kun MD5 numerot täsmäävät, on turvallista asentaa päivitys
    1. Avaa Päivittäjäsovellus tai mene Tietoja laitteesta osioon Asetuksissa ja napauta Järjestelmäpäivitykset -painiketta
