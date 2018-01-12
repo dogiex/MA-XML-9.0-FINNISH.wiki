@@ -64,7 +64,7 @@
 * MiuiScanner.apk
 * MiuiScreenRecorder.apk
 * MiuiSystemUi.apk
-* MiuiVideo.apk
+* MiuiVideoGlobal.apk
 * MiuiVideoLeo.apk
 * MiWallpaper.apk
 * Mms.apk
